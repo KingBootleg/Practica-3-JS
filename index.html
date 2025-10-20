@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buscador de Campeones de LoL</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="contenedor-principal">
+    <h1>Buscador de Campeones de League of Legends</h1>
+    <form action="">
+        <label for="inputID">Introduce el nombre del campeón (en inglés):</label>
+        <input type="text" name="inputID" id="inputID" placeholder="Ej.: Garen, Ahri, Yasuo">
+        <button id="botonBuscar">Buscar</button>
+
+        <h3>Información del Campeón</h3>
+        <h2 id="nombrePersonaje"></h2>
+        <p>Título: <span id="titulo"></span></p>
+        <p>Rol: <span id="rol"></span></p>
+        <p>Tipo/Clase: <span id="tipo"></span></p>
+        <p>Descripción:</p>
+        <p class="descripcion" id="descripcion"></p>
+        <p>Imagen:</p>
+        <img id="imagenPersonaje" src="" alt="Imagen del campeón" class="oculto">
+        <p id="mensajeError" class="error-msg"></p>
+        <div id="Habilidades" class="habilidades-container"></div>
+    </form>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
